@@ -1,0 +1,28 @@
+#payment{
+padding:100px 8%;
+text-align:center;
+}
+
+.payment-buttons{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+margin-top:25px;
+}
+
+.payment-buttons .btn{
+padding:12px 30px;
+border-radius:30px;
+border:none;
+background:linear-gradient(90deg,#00e0ff,#00ffa3);
+color:black;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+text-decoration:none;
+}
+
+.payment-buttons .btn:hover{
+transform:scale(1.05);
+}

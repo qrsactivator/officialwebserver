@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Platform</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+color:white;
+overflow-x:hidden;
+background:#0f172a;
+}
+
+/* ANIMATED BACKGROUND */
+
+.background{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.circle{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+opacity:0.7;
+animation:float 20s infinite ease-in-out;
+}
+
+.circle:nth-child(1){
+width:400px;
+height:400px;
+background:#00e0ff;
+top:10%;
+left:10%;
+}
+
+.circle:nth-child(2){
+width:350px;
+height:350px;
+background:#00ffa3;
+top:60%;
+left:70%;
+animation-delay:5s;
+}
+
+.circle:nth-child(3){
+width:300px;
+height:300px;
+background:#7c3aed;
+top:40%;
+left:40%;
+animation-delay:10s;
+}
+
+@keyframes float{
+0%{transform:translateY(0px) translateX(0px);}
+50%{transform:translateY(-60px) translateX(40px);}
+100%{transform:translateY(0px) translateX(0px);}
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+backdrop-filter:blur(12px);
+background:rgba(0,0,0,0.3);
+padding:15px 8%;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00e0ff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+background:linear-gradient(90deg,#00e0ff,#00ffa3);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:15px;
+opacity:0.9;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 30px;
+border-radius:30px;
+border:none;
+background:linear-gradient(90deg,#00e0ff,#00ffa3);
+font-weight:600;
+cursor:pointer;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:36px;
+margin-bottom:40px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.2);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(15px);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00e0ff;
+}
+
+.price{
+font-size:35px;
+color:#00ffa3;
+margin:15px 0;
+}
+
+/* FORM */
+
+form{
+display:flex;
+flex-direction:column;
+max-width:400px;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+}
+
+textarea{
+height:120px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.4);
+}
+
+</style>
+</head>
+
+<body> 
+<div class="cursor-glow"></div>
+
+<!-- ANIMATED BACKGROUND -->
+<div class="background">
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+</div>
+
+<header>
+
+<nav>
+<h1>QRS SERVER</h1>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#SUPPORT DEVICE">SUPPORT DEVICE</a></li>
+<li><a href="#SERVICES">SERVICES</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#CONTACT US">CONTACT US</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<h1>QRS SERVER</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<H1>HERE At QRS-server, we provide reliable and efficient services to help your business grow. From mobile unlocking to server tools, we offer everything you need to stay ahead in today's fast-paced market.</H1>
+</div>
+
+
+
+
+
+
+</section>
+
+<!-- SUPPORT DEVICE -->
+
+<section id="SUPPORT DEVICE">
+
+<h2 class="section-title">SUPPORT DEVICE</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<H1>ALL ANDROID DEVICES</H1>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<H1>ALL IPHONE DEVICES</H1>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<H1>ALL IPAD DEVICES</H1>
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="SERVICES">
+
+    <h2 class="section-title">SERVICES</h2>
+
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/000000/iphone.png">
+<h3>A12+ Hello Bypass</h3>
+<h1>Bypass iCloud Activation Lock. Instant service tool.</h1>
+<div class="buttons"> </div>
+<div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/000000/iphone.png">
+<h3>A5 HELLO BYPASS</h3>
+<h1>Bypass iCloud Activation Lock. Instant service tool.</h1>
+<div class="buttons"> </div>
+<div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/000000/iphone.png">
+<h3>FRP UNLOCK</h3>
+<h1>Remove Google account lock from Android devices.</h1>
+<div class="buttons"> </div>
+<div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/lock.png">
+<h3>Ramdisk Tool 6 TO X</h3>
+<H1>Bypass passcode for supported iPhone versions.</H1>
+<div class="buttons">
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/menu.png">
+<h3>Open Menu</h3>
+<H1>FMI OFF premium tool. Remove account permanently.</H1>
+<div class="buttons">
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/100/settings.png">
+<h3>MDM Bypass</h3>
+<H1>Remote management bypass for iPhone and iPad.</H1>
+<div class="buttons">
+
+</div>
+</div>
+
+</section>
+
+<!-- PRICING -->
+
+<section id="pricing">
+
+<h2 class="section-title">Pricing</h2>
+
+<div class="grid">
+
+<div class="card">
+<h1>A12+ HELLO BYPASS</h1>
+<div class="price">$4</div>
+<p>INSTANT</p>
+
+</div>
+
+<div class="card">
+<h1>A5 HELLO BYPASS</h1>
+<div class="price">$1</div>
+<p>INSTANT</p>
+
+</div>
+
+<div class="card">
+<h1>FRP UNLOCK</h1>
+<div class="price">$15</div>
+<p>INSTANT</p>
+
+</div>
+
+<div class="card">
+<h1>RAMDISK TOOL 6 TO X</h1>
+<div class="price">$2</div>
+<p>INSTANT</p>
+
+</div>
+
+<div class="card">
+<h1>OPEN MENU</h1>
+<div class="price">$10</div>
+<p>INSTANT</p>
+
+</div>
+
+<div class="card">
+<h1>MDM BYPASS</h1>
+<div class="price">$40</div>
+<p>INSTANT</p>
+
+</div>
+</section>
+
+<!--PAYMENT MODE-->
+
+
+<section id="payment">
+
+  <nav>
+<h2>>Payment Options</h2>
+<p>Select your preferred payment method:</p></h2>
+
+<div class="payment-buttons">
+
+<!-- GCash -->
+<a href="https://t.me/gcashpayment01" target="_blank" class="btn">Pay via GCash</a>
+
+<!-- USDT -->
+<a href="https://t.me/PAYMENTFORCRYPTO" target="_blank" class="btn">Pay via Crypto</a>
+
+</div>
+
+</section>
+
+<!-- CONTACT US -->
+
+<section id="CONTACT US">
+
+<h2 class="section-title">FAST CONTACT</h2>
+
+<a href="https://www.facebook.com/profile.php?id=61588143225146" target="_blank" class="btn">FACEBOOK</a>
+<a href="https://t.me/FASTCONTACT1" target="_blank" class="btn">TELEGRAM</a>
+
+<form>
+
+
+
+</form>
+
+</section>
+
+<footer>
+
+<H1>© 2026 QRS-SERVER</H1>
+
+</footer>
+
+<script>
+
+const glow = document.querySelector(".cursor-glow");
+
+document.addEventListener("mousemove", (e) => {
+
+glow.style.left = e.clientX + "px";
+glow.style.top = e.clientY + "px";
+
+});
+
+</script>
+</body>
+</html>
